@@ -1,26 +1,6 @@
 [
   {
     "series": "us_stock",
-    "date": "2016-11-25",
-    "value": 2213.35
-  },
-  {
-    "series": "us_stock",
-    "date": "2016-11-28",
-    "value": 2201.72
-  },
-  {
-    "series": "us_stock",
-    "date": "2016-11-29",
-    "value": 2204.66
-  },
-  {
-    "series": "us_stock",
-    "date": "2016-11-30",
-    "value": 2198.81
-  },
-  {
-    "series": "us_stock",
     "date": "2016-12-01",
     "value": 2191.08
   },
@@ -12553,5 +12533,30 @@
     "series": "us_stock",
     "date": "2026-11-20",
     "value": 6910.39
+  },
+  {
+    "series": "us_stock",
+    "date": "2026-11-23",
+    "value": 7237.17
+  },
+  {
+    "series": "us_stock",
+    "date": "2026-11-24",
+    "value": 7201.09
+  },
+  {
+    "series": "us_stock",
+    "date": "2026-11-25",
+    "value": 7182.78
+  },
+  {
+    "series": "us_stock",
+    "date": "2026-11-27",
+    "value": 7297.49
+  },
+  {
+    "series": "us_stock",
+    "date": "2026-11-30",
+    "value": 7344.73
   }
 ]
